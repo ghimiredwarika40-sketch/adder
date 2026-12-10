@@ -1,0 +1,1 @@
+#it takes two number and add and print result
